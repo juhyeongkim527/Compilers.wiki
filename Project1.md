@@ -41,8 +41,6 @@ Comments는 중첩(nested)될 수 없습니다.
 
 ### `globals.h`
 
----
-
 1.
 
 Reserved words의 개수가 6개이므로, 기존 8개에서 6개로 `MAXRESERVED` 를 수정하였습니다.
@@ -54,8 +52,6 @@ Reserved words의 개수가 6개이므로, 기존 8개에서 6개로 `MAXRESERVE
 Token 종류를 저장하는 `enum TokenType` 을 수정하여, 위에서 설명한 Token들이 전부 포함되도록 하였습니다.
 
 ### `main.c`
-
----
 
 1.
 
@@ -74,8 +70,6 @@ Token 종류를 저장하는 `enum TokenType` 을 수정하여, 위에서 설명
 C-Minus에 맞지 않은 Reserved words, symbols는 삭제하고, C-Minus에서 빠진 Reserved words나 symbols를 추가하였습니다.
 
 ### `scan.c`
-
----
 
 1.
 
@@ -148,8 +142,6 @@ Method  1의 구현 설명은 여기까지이며, Method 2의 구현에 대한 �
 ## Method 2 : Lex(Flex) Implementation
 
 `tiny.l` 파일의 내용을 수정하여 C-Minus에 맞도록 `cminus.l` 파일을 생성하였습니다. 수정한 부분은 아래와 같습니다.
-
----
 
 1.
 
